@@ -261,7 +261,14 @@ npm test
 Covers Login, Register, `ReadingFormModal` validation alerts & submission, `Reports` tab switching & empty states, and `ProtectedRoute` redirects.
 
 ## 16. Screenshots
-> Add captured screenshots of the running application (`Login`, `Dashboard`, `Reading History`, `Reports`, and mobile view) into `docs/screenshots/` before final submission.
+Actual screenshots captured from the running local application (`http://localhost:5173`):
+
+- **Login Page:** ![Sweety Login](docs/screenshots/01-login.png)
+- **Main Dashboard (4 Reading Slots & Daily KPIs):** ![Sweety Dashboard](docs/screenshots/02-dashboard.png)
+- **Add Reading Modal & Validation:** ![Sweety Add Reading Modal](docs/screenshots/03-add-reading-modal.png)
+- **Reading History & Pagination:** ![Sweety Reading History](docs/screenshots/04-readings-history.png)
+- **Month-to-Date Report:** ![Sweety Reports](docs/screenshots/05-reports.png)
+- **Mobile Responsive Dashboard (375px):** ![Sweety Mobile Dashboard](docs/screenshots/06-mobile-dashboard.png)
 
 ## 17. Known Assumptions and Limitations
 - **JWT Storage (`localStorage`)**: To match the stateless Bearer-token REST API, the React client stores the JWT in `localStorage`. While simple for an SPA, `localStorage` is accessible to JavaScript if an XSS vulnerability occurred; production deployments should migrate to `HttpOnly; Secure; SameSite` cookies.

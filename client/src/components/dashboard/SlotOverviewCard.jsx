@@ -28,12 +28,12 @@ export default function SlotOverviewCard({
           </div>
           {status ? (
             <span
-              className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium ${status.badgeClass}`}
+              className={`inline-flex shrink-0 whitespace-nowrap items-center rounded-full border px-2.5 py-0.5 text-xs font-medium ${status.badgeClass}`}
             >
               {status.label}
             </span>
           ) : (
-            <span className="inline-flex items-center gap-1 rounded-full bg-slate-200/70 px-2.5 py-0.5 text-xs font-medium text-slate-600">
+            <span className="inline-flex shrink-0 whitespace-nowrap items-center gap-1 rounded-full bg-slate-200/70 px-2.5 py-0.5 text-xs font-medium text-slate-600">
               <Clock className="h-3 w-3" />
               Not logged
             </span>
